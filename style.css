@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Matter Light';
+}
+
+html,body {
+    width: 100%;
+    height: 100%;
+}
+
+#main {
+    width: 100%;
+    background-color: #fff;
+}
+
+#home {
+    width: 100%;
+    min-height: 100vh;
+    border: 2px;
+}
+
+#nav {
+    width: 100%;
+    padding: 30px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#nav img {
+    width: 140px;
+}
+
+#nav #right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+#nav a {
+    text-decoration: none;
+    font-weight: 400;
+    color: #000;
+    letter-spacing: -1;
+    font-size: 1vw;
+}
+
+#nav i {
+    margin-top: 3px;
+    font-size: 20px;
+}
+
+#home #homemain{
+    width: 100%;
+    
+    padding: 15vw 15vw;
+}
+
+#homemain h1 {
+    font-weight: 400;
+    font-size: 1.34vw;
+    letter-spacing: -0.1vw;
+}
+
+.headings {
+    display: flex;
+    gap: 40px;
+}
+
+#homemain .headings h1 {
+    font-size: 7vw;
+    font-weight: 600;
+    letter-spacing:-8px;
+    line-height: 1;
+    color: transparent;
+    -webkit-text-stroke: 1px #000;
+}
+
+#homelast p{
+    font-size: 1.6vw;
+    font-weight: 400;
+    letter-spacing: -.08;
+    width: 70%;
+}
+
+#homelast {
+    padding: 5vw 15vw;
+}
+
+#homelast p::selection{
+    color: #fff;
+    background-color: #000;
+}
+
+#featured {
+    padding: 10vw 15vw;
+    
+}
+
+.fheading>h1 {
+    line-height: 1;
+    font-size: 4vw;
+    font-weight: 400;
+}
+
+.fheading >h1:nth-child(2) {
+    color: transparent;
+    -webkit-text-stroke: 1px #000;
+}
+
+#fimages {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 100vh;
+    margin-top: 5vw;
+    
+}
+
+#fleft {
+    width: 45%;
+    height: inherit;
+    overflow: hidden;
+}
+
+.fleftelm {
+    width: 100%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.fleftelm h1 {
+    font-size: 2.5vw;
+    line-height: 1;
+    font-weight: 400;
+    text-transform: capitalize;
+    margin: 1.5vw 0;
+}
+
+.fleftelm h4 {
+    opacity: .5;
+}
+
+.fleftelm h3 {
+    font-size: 1.3vw;
+    font-weight: 400;
+}
+
+
+
+#fright {
+    width: 45%;
+    height: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+
+}
+
+#fright .images {
+    width: 90%;
+    height: 90%;
+    background-color: none;
+}
+#btndiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#btndiv button {
+    padding: 1.3vw 2.5vw;
+    border-radius: 100px;
+    border: 1px solid #000;
+}
+
+
+
+
+
